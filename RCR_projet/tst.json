@@ -1,0 +1,42 @@
+{
+  "format": "theorie-defauts",
+  "version": 1,
+  "nom": "Deux extensions",
+  "W": [
+    "A"
+  ],
+  "D": [
+    "A : B / C",
+    "A : ~C / ~B"
+  ],
+  "extensions": [
+    {
+      "base": [
+        "A",
+        "C"
+      ],
+      "litteraux": [
+        "A",
+        "C"
+      ],
+      "defauts_appliques": [
+        "d1"
+      ],
+      "coherente": true
+    },
+    {
+      "base": [
+        "A",
+        "~B"
+      ],
+      "litteraux": [
+        "A",
+        "~B"
+      ],
+      "defauts_appliques": [
+        "d2"
+      ],
+      "coherente": true
+    }
+  ]
+}
