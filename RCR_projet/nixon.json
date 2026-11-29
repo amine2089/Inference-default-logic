@@ -1,0 +1,47 @@
+{
+  "format": "theorie-defauts",
+  "version": 1,
+  "nom": "Diamant de Nixon",
+  "W": [
+    "Quaker(nixon)",
+    "Republicain(nixon)"
+  ],
+  "D": [
+    "Quaker(nixon) : Pacifiste(nixon) / Pacifiste(nixon)",
+    "Republicain(nixon) : ~Pacifiste(nixon) / ~Pacifiste(nixon)"
+  ],
+  "extensions": [
+    {
+      "base": [
+        "Quaker(nixon)",
+        "Republicain(nixon)",
+        "Pacifiste(nixon)"
+      ],
+      "litteraux": [
+        "Pacifiste(nixon)",
+        "Quaker(nixon)",
+        "Republicain(nixon)"
+      ],
+      "defauts_appliques": [
+        "d1"
+      ],
+      "coherente": true
+    },
+    {
+      "base": [
+        "Quaker(nixon)",
+        "Republicain(nixon)",
+        "~Pacifiste(nixon)"
+      ],
+      "litteraux": [
+        "~Pacifiste(nixon)",
+        "Quaker(nixon)",
+        "Republicain(nixon)"
+      ],
+      "defauts_appliques": [
+        "d2"
+      ],
+      "coherente": true
+    }
+  ]
+}
