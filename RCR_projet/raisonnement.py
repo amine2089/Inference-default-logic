@@ -92,9 +92,7 @@ def _conseq(ensemble, phi):
     return not _sat(ensemble | frozenset([Non(phi)]))
 
 
-# --------------------------------------------------------------------------
-# API publique
-# --------------------------------------------------------------------------
+
 def satisfiable(formules):
     return _sat(frozenset(formules))
 
