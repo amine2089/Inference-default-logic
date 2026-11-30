@@ -1,7 +1,7 @@
 """
 extensions.py -- Calcul des extensions (Reiter) et conséquences sceptique/crédule.
 
-Algorithme du cours (diapo 14), exploré dans tous les ordres possibles :
+
   1. E <- Th(W)
   2. choisir un défaut non encore appliqué, applicable : prérequis prouvé dans E
      et aucune négation de justification dans E ; alors E <- Th(E U {conséquent})
@@ -151,7 +151,7 @@ def consequence_credule(extensions, phi):
     return ResultatConsequence("crédule", phi, bool(avec), avec, sans, not extensions)
 
 
-# -- créativité : niveau d'acceptation (diapo 22) et explication des défauts ---------
+# -- créativité : niveau d'acceptation  explication des défauts ---------
 NIVEAUX = {
     1: "Niveau 1 : fait certain, φ ∈ Th(W) (sceptique et crédule l'acceptent).",
     2: "Niveau 2 : φ n'est pas dans Th(W) mais figure dans TOUTES les extensions "
